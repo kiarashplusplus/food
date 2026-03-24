@@ -1,0 +1,12 @@
+[project]
+name = "manna"
+version = "0.1.0"
+description = "Kiarash's autonomous grocery ordering agent for Uber Eats"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+manna = "manna.__main__:main"
